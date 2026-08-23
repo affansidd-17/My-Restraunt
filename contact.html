@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - FoodieHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><a href="main.html" style="color: inherit; text-decoration: none;">FoodieHub</a></h1>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search restaurants..." disabled>
+                <button disabled>🔍</button>
+            </div>
+            <div class="header-actions">
+                <button id="cart-btn">Cart (0)</button>
+                <button id="login-btn">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Get in touch with our team</p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Get In Touch</h2>
+                        <p>Have questions about our service? Want to partner with us? We'd love to hear from you!</p>
+
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <h3>📧 Email Us</h3>
+                                <p>support@foodiehub.com</p>
+                                <p>partners@foodiehub.com</p>
+                            </div>
+                            <div class="contact-method">
+                                <h3>📞 Call Us</h3>
+                                <p>+1 (555) 123-4567</p>
+                                <p>Mon-Fri: 9AM - 6PM</p>
+                            </div>
+                            <div class="contact-method">
+                                <h3>📍 Visit Us</h3>
+                                <p>123 Food Street<br>Foodie City, FC 12345</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-section">
+                            <h3>Frequently Asked Questions</h3>
+                            <div class="faq-item">
+                                <h4>How do I place an order?</h4>
+                                <p>Browse restaurants, add items to cart, and checkout. It's that simple!</p>
+                            </div>
+                            <div class="faq-item">
+                                <h4>What are your delivery hours?</h4>
+                                <p>We deliver 24/7 from all our partner restaurants.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h4>How do I become a partner restaurant?</h4>
+                                <p>Contact our partnerships team at partners@foodiehub.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form">
+                        <h2>Send us a Message</h2>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="support">Customer Support</option>
+                                    <option value="partnership">Restaurant Partnership</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="complaint">Complaint</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="container">
+                <h2>Find Us</h2>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <p>📍 Interactive Map Would Be Here</p>
+                        <p>123 Food Street, Foodie City, FC 12345</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="support-section">
+            <div class="container">
+                <h2>Need Immediate Help?</h2>
+                <div class="support-options">
+                    <div class="support-option">
+                        <h3>📱 Live Chat</h3>
+                        <p>Chat with our support team instantly</p>
+                        <button class="btn btn-secondary">Start Chat</button>
+                    </div>
+                    <div class="support-option">
+                        <h3>📚 Help Center</h3>
+                        <p>Browse our comprehensive FAQ and guides</p>
+                        <button class="btn btn-secondary">Visit Help Center</button>
+                    </div>
+                    <div class="support-option">
+                        <h3>📞 Phone Support</h3>
+                        <p>Speak directly with our customer service team</p>
+                        <button class="btn btn-secondary">Call Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FoodieHub</h3>
+                    <p>Your favorite food, delivered fast</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="main.html">Home</a></li>
+                        <li><a href="restaurants.html">Restaurants</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FoodieHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+</body>
+</html>

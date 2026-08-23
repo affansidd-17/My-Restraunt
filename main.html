@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub - Order Food Online</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>FoodieHub</h1>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Enter your delivery address" id="location-input">
+                <button id="location-btn">Locate Me</button>
+            </div>
+            <div class="header-actions">
+                <button id="cart-btn">Cart (0)</button>
+                <button id="login-btn">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="main.html" class="active">Home</a></li>
+                <li><a href="restaurants.html">Restaurants</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Delicious food, delivered fast</h2>
+                <p>Order from your favorite restaurants and get it delivered in minutes</p>
+                <div class="search-food">
+                    <input type="text" placeholder="Enter restaurant, cuisine, or dish" id="food-search">
+                    <button id="search-btn">Search</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories">
+            <div class="container">
+                <h3>What's on your mind?</h3>
+                <div class="category-grid">
+                    <div class="category-item">
+                        <img src="https://via.placeholder.com/100x100?text=Pizza" alt="Pizza">
+                        <p>Pizza</p>
+                    </div>
+                    <div class="category-item">
+                        <img src="https://via.placeholder.com/100x100?text=Burger" alt="Burger">
+                        <p>Burger</p>
+                    </div>
+                    <div class="category-item">
+                        <img src="https://via.placeholder.com/100x100?text=Biryani" alt="Biryani">
+                        <p>Biryani</p>
+                    </div>
+                    <div class="category-item">
+                        <img src="https://via.placeholder.com/100x100?text=Chinese" alt="Chinese">
+                        <p>Chinese</p>
+                    </div>
+                    <div class="category-item">
+                        <img src="https://via.placeholder.com/100x100?text=North+Indian" alt="North Indian">
+                        <p>North Indian</p>
+                    </div>
+                    <div class="category-item">
+                        <img src="https://via.placeholder.com/100x100?text=South+Indian" alt="South Indian">
+                        <p>South Indian</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="restaurants">
+            <div class="container">
+                <h3>Top restaurants near you</h3>
+                <div class="restaurant-grid" id="restaurant-list">
+                    <!-- Restaurants will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Your Cart</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="cart-items">
+                    <!-- Cart items will be populated here -->
+                </div>
+                <div class="cart-total">
+                    <p>Total: $<span id="cart-total">0</span></p>
+                    <button id="checkout-btn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
